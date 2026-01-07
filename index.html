@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopify</title>
+    <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+  <div class="navlinks">
+        <div class="nav-left">
+                <img src="/images/img-1.png" class="logo">
+                <div class="left-navlinks"> 
+                    <ul>
+                        <li class="dropdown">
+                            <a href="#">Start <i class="fa-solid fa-angle-down"></i></a>
+                            <ul class="submenu">
+                                <li><a href="#">Option 1</a></li>
+                                <li><a href="#">Option 2</a></li>
+                                <li><a href="#">Option 3</a></li>
+                            </ul>
+                        </li>
+
+                       
+                        <li class="dropdown">
+                            <a href="#">Sell<i class="fa-solid fa-angle-down"></i></a>
+                            <ul class="submenu">
+                                <li><a href="#">Option 1</a></li>
+                                <li><a href="#">Option 2</a></li>
+                                <li><a href="#">Option 3</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a href="#">Market<i class="fa-solid fa-angle-down"></i></a>
+                            <ul class="submenu">
+                                <li><a href="#">Option 1</a></li>
+                                <li><a href="#">Option 2</a></li>
+                                <li><a href="#">Option 3</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a href="#">Manage<i class="fa-solid fa-angle-down"></i></a>
+                            <ul class="submenu">
+                                <li><a href="#">Option 1</a></li>
+                                <li><a href="#">Option 2</a></li>
+                                <li><a href="#">Option 3</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div> 
+
+             
+        </div>        
+                
+                <div class="right-navlinks">
+                    <ul>
+                        <li><a href="#">Pricing</a></li>
+                        <li class="dropdown">
+                            <a href="#">Learn<i class="fa-solid fa-angle-down"></i></a>
+                            <ul class="submenu">
+                                <li><a href="#">Option 1</a></li>
+                                <li><a href="#">Option 2</a></li>
+                                <li><a href="#">Option 3</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="login.html">Log in</a></li>
+                    </ul>
+                    <button type="btn">Start Free Trial</button>
+                </div>
+    </div>
+
+    <div class="content">
+        <div class="left-content">
+            <h1>Anyone, Anywhere <br>can start a business</h1>
+            <button type="btn">Start Free Trial</button>
+        </div>    
+
+        <div class="right-column">
+            <img src="/images/img-2.png">
+        </div>
+    </div>
+   
+
+
+    <script>
+        document.querySelectorAll('.dropdown i').forEach(icon => {
+  icon.addEventListener('click', (e) => {
+    e.preventDefault(); // stop link default
+    const submenu = icon.parentElement.nextElementSibling;
+    submenu.style.display = submenu.style.display === 'block' ? 'none' : 'block';
+  });
+});
+    </script>
+</body>
+</html>
